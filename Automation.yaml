@@ -1,0 +1,37 @@
+  - id: tijdproportionele_verwarming
+    alias: TPC - Tijdproportionele verwarming
+    description: >
+      Regelt een verwarming tijdproportioneel
+      met een vaste cyclus van 10 minuten.
+      (Time-Proportional Control)
+    initial_state: true
+    triggers:
+      - trigger: time_pattern
+        minutes: "/10"
+    actions:
+      - variables:
+          percentage: >
+            {{ states('input_number.verwarming_vermogen') | float(0) }}
+          cyclustijd: 600
+          aantijd: >
+            {{ (600 * (percentage | float) / 100) | round(0) | int }}
+      - action: switch.turn_off
+        target:
+          entity_id: switch.verwarming
+      - if:
+          - condition: template
+            value_template: "{{ aantijd | int > 0 }}"
+        then:
+          - action: switch.turn_on
+            target:
+              entity_id: switch.verwarming
+          - delay:
+              seconds: "{{ aantijd | int }}"
+          - action: switch.turn_off
+            target:
+              entity_id: switch.verwarming
+    mode: restart
+
+
+
+
