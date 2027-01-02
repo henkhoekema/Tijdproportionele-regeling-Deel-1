@@ -30,16 +30,19 @@ input_number.verwarming_vermogen
 
 > **Let op:** Niet ieder apparaat is geschikt voor regelmatig in- en uitschakelen. Controleer of het apparaat en de gebruikte schakelaar hiervoor geschikt zijn. Bij verwarming zijn onafhankelijke temperatuurbeveiligingen belangrijk.
 
-## Licentie
+---
 
-Dit project is beschikbaar onder de Creative Commons
-Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+Licentie
 
-Je mag dit project gratis gebruiken, kopiëren, aanpassen en delen,
-mits je Henk Hoekema als oorspronkelijke maker vermeldt.
+Dit project is beschikbaar onder de Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
 
-Commercieel gebruik is niet toegestaan zonder voorafgaande
-schriftelijke toestemming.
+Je mag dit project gratis gebruiken, kopiëren, aanpassen en delen, mits de oorspronkelijke maker wordt vermeld.
+
+Commercieel gebruik is niet toegestaan zonder voorafgaande schriftelijke toestemming.
 
 Licentievoorwaarden:
 https://creativecommons.org/licenses/by-nc/4.0/
+
+
+
+
